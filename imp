@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Coffee House</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #4b2e2e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        section {
+            padding: 20px;
+        }
+        h2 {
+            color: #4b2e2e;
+        }
+        ul {
+            line-height: 1.8;
+        }
+        footer {
+            background-color: #4b2e2e;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Coffee House ☕</h1>
+    <p>Your daily dose of freshness</p>
+</header>
+
+<section>
+    <h2>About Coffee</h2>
+    <p>Coffee is one of the most popular beverages worldwide. It is known for its rich aroma and energizing effect.</p>
+
+    <h2>Our Menu</h2>
+    <ul>
+        <li>Espresso</li>
+        <li>Cappuccino</li>
+        <li>Latte</li>
+        <li>Mocha</li>
+        <li>Cold Brew</li>
+    </ul>
+
+    <h2>Why Choose Us?</h2>
+    <p>We serve high-quality coffee made from the finest beans to give you the best experience.</p>
+</section>
+
+<footer>
+    <p>© 2026 Coffee House. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
